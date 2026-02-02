@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="ru">
+	@include("./../common/head.html", { "title": "Главная" })
+
+	<body>
+		<main>
+            <div class="bonus">
+                <div class="bonus__start">
+                    <img
+                        src="./img/gift.svg"
+                        width="64"
+                        height="64"
+                        loading="lazy"
+                        alt=""
+                    />
+                    <div class="bonus__start-title">
+                        Получите приветственный бонус при оформлении заказа в
+                        течение 30 минут
+                    </div>
+                    <button type="button" class="bonus__start-btn">
+                        Участвовать
+                    </button>
+                </div>
+                <div class="bonus__body">
+                    <div class="bonus__main">
+                        <div class="bonus__title">Отсчёт пошёл, успевайте!</div>
+                        <div class="bonus__subtitle">
+                            Скопируйте и примените промокод при оформлении заказа
+                        </div>
+                        <div class="bonus__field">
+                            <div class="bonus__field-wrap">
+                                <input
+                                    class="bonus__field-input"
+                                    type="text"
+                                    name="bonus-code"
+                                    id="bonus-code"
+                                    value="ПРОМО"
+                                />
+                                <button type="button" class="bonus__field-btn-copy">
+                                    <svg class="icon"><use xlink:href="./img/sprite.svg#copy"></use></svg>
+                                </button>
+                            </div>
+                            <div class="bonus__field-info-text">
+                                Промокод скопирован!
+                            </div>
+                        </div>
+                    </div>
+                    <div class="bonus__text-small">
+                        Воспользуйтесь скидкой!
+                    </div>
+                    <div class="bonus__timer"></div>
+                </div>
+                <button type="button" class="bonus__close">
+					<svg class="icon"><use xlink:href="./img/sprite.svg#close"></use></svg>
+                </button>
+            </div>
+        </main>
+	</body>
+
+	<script src="./js/build.js"></script>
+</html>
